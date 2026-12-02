@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy · Nept Track</title>
   <link rel="canonical" href="https://nept-track.vercel.app/privacy-policy.html" />
-<meta name="description" content="How Nept Track handles your data: everything stays on your phone." />
+<meta name="description" content="How Nept Track handles your data: your records stay on your phone, and you decide what leaves it." />
 <meta name="theme-color" content="#FFFFFF" />
 <link rel="icon" href="images/favicon.png" sizes="48x48" type="image/png" />
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
@@ -30,7 +30,7 @@
 <article class="doc">
   <a class="back-link" href="index.html">← Back to home</a>
   <h1>Nept Track Privacy Policy</h1>
-  <p class="date">Effective 14 November 2026</p>
+  <p class="date">Effective 3 December 2026</p>
 
   <section>
     <h2>Your data stays on your phone</h2>
@@ -51,7 +51,8 @@
       <li><strong>Cloud backups</strong> (Premium only, and only when you tap Back up now): a copy of your tasks and habits, money records, notes, captures, alarms, sketches and special dates, kept so you can restore them. Period tracker data is never included. We keep your five most recent backups.</li>
       <li><strong>Invites</strong> (only if you use them): your invite code, which account invited which, your points, and on how many days an invited person used the app. The person who invited you sees your profile name, or part of your email address, in their list of invited friends.</li>
     </ul>
-    <p><strong>Without an account</strong>, the app still asks our server, each time it opens, whether this install has Premium and whether it has been blocked for abuse. That request carries the Nept ID and the app version. We do not store it.</p>
+    <p><strong>Each time the app opens</strong>, with or without an account, it asks our server whether this install has Premium and whether it has been blocked for abuse. That request carries the Nept ID and the app version.</p>
+    <p><strong>Install record.</strong> From version 2.8.8, while Share anonymous usage data is on, our server keeps one record for this install under its Nept ID: phone model, Android version, app language, country (looked up from the connection; the network address itself is not kept, and never your exact location), whether you are signed in and have Premium, when the install was first and last seen, and how many times the app was opened. It holds no name, email or anything you write in the app. We use it to see which phones and app versions are in use and to find problems. It is kept with Supabase and deleted on request. While the setting is off, the record is not created or updated.</p>
     <p>Accounts are kept with Supabase (Supabase, Inc.; database and sign-in) and photos and backups with Cloudflare R2 (Cloudflare, Inc.; file storage). They process this data for us and do not use it for their own purposes. We do not sell it or use it for advertising.</p>
     <p><strong>Deleting your account.</strong> Steps are also on the <a href="delete-account.html">Delete your account</a> page. In the app, open Settings → Premium → Delete account. This removes your account, profile, photo and cloud backups from our server straight away and cannot be undone. The data on your phone is not touched. If you cannot open the app, email us from the address of the account and we will delete it within 30 days. A paid subscription is separate and must be cancelled in Google Play.</p>
   </section>
@@ -77,7 +78,7 @@
       <li><strong>Measuring our own ads.</strong> Our Firebase Analytics is linked to our Google Ads account. Google Ads receives anonymous counts of a few actions, such as a first task being created or a Premium purchase, so we can see whether our ads bring people who use the app. Using this data to personalise ads is switched off.</li>
     </ul>
     <h3>Turning it off</h3>
-    <p>Settings &rsaquo; Your data &rsaquo; Share anonymous usage data switches off both Clarity and Firebase Analytics at once. It is on when you first install the app. While it is off, nothing is recorded or sent, the app-instance id is not given to RevenueCat, and one stored earlier is removed.</p>
+    <p>Settings &rsaquo; Data and privacy &rsaquo; Share anonymous usage data switches off Clarity, Firebase Analytics and the install record at once. It is on when you first install the app. While it is off, nothing is recorded or sent, the app-instance id is not given to RevenueCat, and one stored earlier is removed.</p>
   </section>
 
   <section>
@@ -103,6 +104,7 @@
   <section>
     <h2>Camera and microphone</h2>
     <p><strong>Camera.</strong> The app opens the camera only when you choose to take a photo for a note. The photo is saved on your phone with that note. It is not uploaded, and it is not part of a cloud backup.</p>
+    <p><strong>Photos and files.</strong> When you add a picture to a sketch, or attach a photo or PDF to a note, the app opens your phone’s own picker and receives only the item you pick. It is copied into the app on your phone and is not uploaded, except a picture you attach to a support ticket. Saving a sketch to your gallery writes one image; the app cannot read your other photos.</p>
     <p><strong>Microphone.</strong> The app listens only while you use voice input, in search or in Ask Nept, and shows when it is listening. Your speech is turned into text by your phone's speech service (on Android, Google's), which may process the audio on Google's servers under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app receives only the text and never records, keeps or sends audio itself.</p>
     <p>Android asks for each permission the first time you use the feature. Both are optional: the rest of the app works without them, and you can take them back in your phone's settings.</p>
   </section>
