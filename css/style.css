@@ -387,7 +387,7 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
   position: sticky; top: calc(50vh - min(330px, 40vh)); display: flex; flex-direction: column;
   align-items: center; gap: 18px;
 }
-.tour-phone { position: relative; width: min(300px, 36vh); aspect-ratio: 1080 / 2340; }
+.tour-phone { position: relative; width: min(300px, 36vh); aspect-ratio: 1080 / 1920; }
 .tour-shot {
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
   opacity: 0; transform: scale(1.04); transition: opacity .45s ease, transform .6s cubic-bezier(.2, .8, .2, 1);
